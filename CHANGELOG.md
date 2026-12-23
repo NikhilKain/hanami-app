@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.4 — 23 December 2026
+
+- **Pick your reminder time.** Set a default in Settings → Reminder time, or a different
+  time on any title’s Remind me card (reminders used to be fixed at 7:30 pm).
+- Reminder notifications can mark the next episode watched or ask again tomorrow.
+- Schedule shows how many days away each release is; Library shelf counts no longer get cut off.
+
 ## 0.2.3 — 20 November 2026
 
 - **Send feedback** from Settings: report a bug, request a feature, send a message or rate
