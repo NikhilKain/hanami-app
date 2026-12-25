@@ -20,7 +20,7 @@ Free, with no ads or Hanami account. Your list lives on your phone, with optiona
 <a href="docs/screenshots/05-detail.png"><img src="docs/screenshots/05-detail.png" width="19%" alt="A title's page with progress"></a>
 <a href="docs/screenshots/02-library.png"><img src="docs/screenshots/02-library.png" width="19%" alt="Library shelves"></a>
 <a href="docs/screenshots/06-stats.png"><img src="docs/screenshots/06-stats.png" width="19%" alt="Your numbers"></a>
-<a href="docs/screenshots/07-trakt.png"><img src="docs/screenshots/07-trakt.png" width="19%" alt="Trakt sync"></a>
+<a href="docs/screenshots/08-glass.png"><img src="docs/screenshots/08-glass.png" width="19%" alt="Liquid glass and its sliders"></a>
 
 <br>
 
@@ -71,6 +71,22 @@ from TMDB.
 **Your numbers**<br>
 Hours watched, a daily activity heatmap, streaks, month by month, the days and times
 you watch most, and your most-watched titles.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**On your home screen**<br>
+Five widgets: continue watching with a button for the next episode, your shelf, what's
+coming up, a countdown, and one made of liquid glass.
+
+</td>
+<td valign="top">
+
+**Solid or liquid glass**<br>
+Choose plain surfaces or glass that blurs and bends what's behind it, with sliders for
+blur, edge light and refraction.
 
 </td>
 </tr>

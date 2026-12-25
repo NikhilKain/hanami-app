@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0 — 25 December 2026
+
+- **A new look, everywhere.** Every screen, the floating bar, page transitions and the back
+  gesture have been redesigned, and choices are now segmented buttons.
+- **Liquid glass.** Switch it on in Settings → Appearance → Surfaces, and set the blur, edge
+  light and refraction yourself. Solid is still there and stays the default.
+- **Home screen widgets.** Continue watching (with a button for the next episode), Liquid
+  glass, Your shelf, Coming up and Countdown. Glass widgets show the title’s artwork, or
+  your wallpaper if you pick one in Settings → Widgets.
+
 ## 0.2.4 — 23 December 2026
 
 - **Pick your reminder time.** Set a default in Settings → Reminder time, or a different
